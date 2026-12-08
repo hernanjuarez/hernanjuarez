@@ -4,7 +4,7 @@
 
 Soy estudiante de la Tecnicatura Universitaria en Ciencia de Datos e Inteligencia Artificial en la Universidad del Gran Rosario.
 
-Me interesa transformar datos en información útil para la toma de decisiones, mediante análisis, programación, visualización y automatización.
+Me interesa transformar datos en información útil para la toma de decisiones mediante análisis, programación, visualización y automatización.
 
 Actualmente estoy desarrollando mis habilidades en SQL, Python y análisis de datos, con especial interés en Business Intelligence y Data Analytics.
 
@@ -28,19 +28,35 @@ Actualmente estoy desarrollando mis habilidades en SQL, Python y análisis de da
 
 ### Lenguajes de programación
 
-\<p> \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge\&logo=c\&logoColor=black)"/> \</p>
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
+</p>
 
 ### Análisis y manipulación de datos
 
-\<p> \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)"/> \</p>
+<p>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+</p>
 
 ### Bases de datos
 
-\<p> \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/MySQL_Workbench-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL_Workbench-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/> \</p>
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL_Workbench-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+</p>
 
 ### Herramientas y entorno de desarrollo
 
-\<p> \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/RStudio-75AADB?style=for-the-badge&logo=rstudioide&logoColor=white](https://img.shields.io/badge/RStudio-75AADB?style=for-the-badge\&logo=rstudioide\&logoColor=white)"/> \</p>
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+  <img src="https://img.shields.io/badge/RStudio-75AADB?style=for-the-badge&logo=rstudioide&logoColor=white"/>
+</p>
 
 ---
 
@@ -48,13 +64,13 @@ Actualmente estoy desarrollando mis habilidades en SQL, Python y análisis de da
 
 Estoy construyendo mi portfolio mediante proyectos prácticos orientados a resolver problemas reales de negocio.
 
-| Proyecto                   | Tecnologías     | Objetivo                                           |
-| -------------------------- | --------------- | -------------------------------------------------- |
-| Análisis de ventas         | SQL / MySQL     | Facturación, tendencias y comportamiento comercial |
-| Análisis de clientes       | Python / Pandas | Segmentación y comportamiento de compra            |
-| Exploración de datos       | Python / NumPy  | Limpieza, EDA y visualización                      |
-| Análisis de rentabilidad   | SQL / Excel     | Costos, márgenes y rentabilidad                    |
-| Automatización de análisis | Python          | Optimización de procesos de datos                  |
+| Proyecto | Tecnologías | Objetivo |
+|---|---|---|
+| Análisis de ventas | SQL / MySQL | Facturación, tendencias y comportamiento comercial |
+| Análisis de clientes | Python / Pandas | Segmentación y comportamiento de compra |
+| Exploración de datos | Python / NumPy | Limpieza, EDA y visualización |
+| Análisis de rentabilidad | SQL / Excel | Costos, márgenes y rentabilidad |
+| Automatización de análisis | Python | Optimización de procesos de datos |
 
 *Los proyectos se irán incorporando a medida que avance su desarrollo.*
 
@@ -81,7 +97,14 @@ Desarrollarme profesionalmente en el área de Data Analytics, participando en pr
 
 ## 🤝 Conectemos
 
-\<p> \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)" target="\_blank"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="[https://github.com/](https://github.com/)" target="\_blank"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \</p>
+<p>
+  <a href="https://www.linkedin.com/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/hernanjuarez" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
 📍 Buenos Aires, Argentina
 
